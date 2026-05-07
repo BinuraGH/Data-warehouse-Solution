@@ -1,0 +1,82 @@
+﻿<DeploymentSnapshot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Target>
+    <Database>Olympic Datawarehouse Tutorial assignment 2</Database>
+    <Server>localhost</Server>
+    <ConnectionString>Data Source=localhost;Timeout=0</ConnectionString>
+  </Target>
+  <Options>
+    <TransactionalDeployment>false</TransactionalDeployment>
+    <PartitionDeployment>DeployPartitions</PartitionDeployment>
+    <RoleDeployment>DeployRolesRetainMembers</RoleDeployment>
+    <ProcessingOption>Default</ProcessingOption>
+    <OutputScript></OutputScript>
+    <ImpactAnalysisFile></ImpactAnalysisFile>
+    <ConfigurationSettingsDeployment>Deploy</ConfigurationSettingsDeployment>
+    <OptimizationSettingsDeployment>Deploy</OptimizationSettingsDeployment>
+    <WriteBackTableCreation>UseExisting</WriteBackTableCreation>
+  </Options>
+  <Snapshot>
+    <ObjectSnapshots>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
+        <TimeStamp>4sapJvvSWHr4BvLV/rQwX4r0DZg=08-Dec-25 11:48:00 PM08-Dec-25 9:26:50 PM</TimeStamp>
+        <ID>
+          <String>Olimpic_DW</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>aXl5WA3aI6/lTX+gIBReXhRu5sk=08-Dec-25 9:55:12 PM08-Dec-25 9:35:38 PM</TimeStamp>
+        <ID>
+          <String>Olimpic_DW</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>fNlIDP+gVIIQ/Nr3Jt02vM5/bCA=08-Dec-25 10:36:16 PM08-Dec-25 9:55:12 PM</TimeStamp>
+        <ID>
+          <String>Dim Medal</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>BX6nf+GUcVObO4ptinc0d538dv0=09-Dec-25 9:16:30 AM08-Dec-25 9:55:12 PM</TimeStamp>
+        <ID>
+          <String>Dim Athlete</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>t6t6PlDqUvhPt7yoyNhVd4AV5Wg=08-Dec-25 10:36:11 PM08-Dec-25 9:55:12 PM</TimeStamp>
+        <ID>
+          <String>Dim Event</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>5SJ1prCnQWbv9Esz+A/8V04Z7b4=08-Dec-25 10:23:39 PM08-Dec-25 9:55:12 PM</TimeStamp>
+        <ID>
+          <String>Dim Date</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>xcU2t64NF6e2ZgBKSMto2kc8+hI=09-Dec-25 9:16:30 AM08-Dec-25 9:55:12 PM235v7ntYmXfGJR3r4W9R8ZrZTpI=08-Dec-25 9:55:12 PM08-Dec-25 9:55:12 PM</TimeStamp>
+        <ID>
+          <String>Olimpic_DW_cube</String>
+        </ID>
+      </ObjectSnapshot>
+    </ObjectSnapshots>
+    <DatabaseSnapshot>
+      <Type>Microsoft.AnalysisServices.Database</Type>
+      <TimeStamp>kO4rYcP65+XLeE/ljpsZ3s0S8GA=08-Dec-25 9:19:59 PM08-Dec-25 9:19:59 PM</TimeStamp>
+      <ID>
+        <String>Olympic Datawarehouse Tutorial assignment 2</String>
+      </ID>
+    </DatabaseSnapshot>
+    <Granularity>Coarse</Granularity>
+  </Snapshot>
+  <AssemblyLocations />
+  <ProcessingComplete>true</ProcessingComplete>
+  <LastDeployed>2025-12-09T03:46:42.873333Z</LastDeployed>
+</DeploymentSnapshot>

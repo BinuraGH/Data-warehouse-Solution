@@ -1,0 +1,201 @@
+country_code,country
+AFG,Afghanistan
+ALB,Albania
+ALG,Algeria
+ASA,American Samoa
+AND,Andorra
+ANG,Angola
+ANT,Antigua and Barbuda
+ARG,Argentina
+ARM,Armenia
+ARU,Aruba
+AUS,Australia
+AUT,Austria
+AZE,Azerbaijan
+BAH,Bahamas
+BRN,Bahrain
+BAN,Bangladesh
+BAR,Barbados
+BLR,Belarus
+BEL,Belgium
+BIZ,Belize
+BEN,Benin
+BER,Bermuda
+BHU,Bhutan
+BOL,Bolivia
+BIH,Bosnia and Herzegovina
+BOT,Botswana
+BRA,Brazil
+BRU,Brunei Darussalam
+BUL,Bulgaria
+BUR,Burkina Faso
+BDI,Burundi
+CIV,Côte d'Ivoire
+CAM,Cambodia
+CMR,Cameroon
+CAN,Canada
+CPV,Cape Verde
+CAY,Cayman Islands
+CAF,Central African Republic
+CHA,Chad
+CHI,Chile
+TPE,Chinese Taipei
+COL,Colombia
+COM,Comoros
+CGO,Congo
+COK,Cook Islands
+CRC,Costa Rica
+CRO,Croatia
+CUB,Cuba
+CYP,Cyprus
+CZE,Czech Republic
+COD,Democratic Republic of the Congo
+DEN,Denmark
+DOM,Dominican Republic
+DMA,Dominique
+ECU,Ecuador
+EGY,Egypt
+EST,Estonia
+SWZ,Eswatini
+ETH,Ethiopia
+FSM,Federated States of Micronesia
+FIJ,Fiji
+FIN,Finland
+FRA,France
+GAB,Gabon
+GAM,Gambia
+GEO,Georgia
+GER,Germany
+GHA,Ghana
+GBR,Great Britain
+GRE,Greece
+GRN,Grenada
+GUM,Guam
+GUA,Guatemala
+GUI,Guinea
+GBS,Guinea-Bissau
+GUY,Guyana
+HAI,Haiti
+HON,Honduras
+HKG,"Hong Kong, China"
+HUN,Hungary
+ISL,Iceland
+IND,India
+INA,Indonesia
+IRQ,Iraq
+IRL,Ireland
+IRI,Islamic Republic of Iran
+ISR,Israel
+ITA,Italy
+JAM,Jamaica
+JPN,Japan
+JOR,Jordan
+KAZ,Kazakhstan
+KEN,Kenya
+KIR,Kiribati
+KOS,Kosovo
+KUW,Kuwait
+KGZ,Kyrgyzstan
+LAO,Lao People's Democratic Republic
+LAT,Latvia
+LBN,LBN
+LES,Lesotho
+LBR,Liberia
+LBA,Libya
+LIE,Liechtenstein
+LTU,Lithuania
+LUX,Luxembourg
+MAD,Madagascar
+MAW,Malawi
+MAS,Malaysia
+MDV,Maldives
+MLI,Mali
+MLT,Malta
+MHL,Marshall Islands
+MTN,Mauritania
+MRI,Mauritius
+MEX,Mexico
+MGL,Mongolia
+MNE,Montenegro
+MAR,Morocco
+MOZ,Mozambique
+MYA,Myanmar
+NAM,Namibia
+NRU,Nauru
+NEP,Nepal
+NED,Netherlands
+NZL,New Zealand
+NCA,Nicaragua
+NIG,Niger
+NGR,Nigeria
+MKD,North Macedonia
+NOR,Norway
+OMA,Oman
+PAK,Pakistan
+PLW,Palau
+PLE,Palestine
+PAN,Panama
+PNG,Papua New Guinea
+PAR,Paraguay
+CHN,People's Republic of China
+PER,Peru
+PHI,Philippines
+POL,Poland
+POR,Portugal
+PUR,Puerto Rico
+QAT,Qatar
+KOR,Republic of Korea
+MDA,Republic of Moldova
+ROC,ROC
+ROU,Romania
+RWA,Rwanda
+SKN,Saint Kitts and Nevis
+LCA,Saint Lucia
+SAM,Samoa (until 1996 Western Samoa)
+SMR,San Marino
+STP,Sao Tome and Principe
+KSA,Saudi Arabia
+SEN,Senegal
+SRB,Serbia
+SEY,Seychelles
+SLE,Sierra Leone
+SGP,Singapore
+SVK,Slovakia
+SLO,Slovenia
+SOL,Solomon Islands
+SOM,Somalia
+RSA,South Africa
+SSD,South Sudan
+ESP,Spain
+SRI,Sri Lanka
+VIN,St Vincent and the Grenadines
+SUD,Sudan
+SUR,Suriname
+SWE,Sweden
+SUI,Switzerland
+SYR,Syrian Arab Republic
+TJK,Tajikistan
+THA,Thailand
+TLS,Timor-Leste
+TOG,Togo
+TGA,Tonga
+TTO,Trinidad and Tobago
+TUN,Tunisia
+TUR,Turkey
+TKM,Turkmenistan
+TUV,Tuvalu
+UGA,Uganda
+UKR,Ukraine
+UAE,United Arab Emirates
+TAN,United Republic of Tanzania
+USA,United States of America
+URU,Uruguay
+UZB,Uzbekistan
+VAN,Vanuatu
+VEN,Venezuela
+VIE,Vietnam
+IVB,"Virgin Islands, British"
+ISV,"Virgin Islands, US"
+YEM,Yemen
+ZAM,Zambia
+ZIM,Zimbabwe
